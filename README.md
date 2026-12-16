@@ -9,8 +9,10 @@
 An entry for the make.fun bounty "One-Liner Laughs: A Beginner's Joke Bounty":
 a single light, funny one-liner — no meanness, no setup, just one sentence
 with a concrete image and a small twist at the end. The line is 135
-characters, comfortably inside the bounty's 1–200 character gate, and reads
-cold with no context needed.
+characters (excluding the trailing newline the program appends),
+comfortably inside the bounty's 1–200 character gate, and reads cold with
+no context needed: the joke is the standoff — owner and plant each waiting
+for the other to move first.
 
 ## The entry
 
